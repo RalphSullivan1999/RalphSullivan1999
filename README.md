@@ -1,16 +1,27 @@
-## Hi there 👋
+# Yo, I'm RalphSullivan1999
 
-<!--
-**RalphSullivan1999/RalphSullivan1999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building cool things on the internet. Technical writer.
 
-Here are some ideas to get you started:
+I'm a technical writer. There is no place like ~. Writing from Austria.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Off-screen
+
+- Loves birdwatching
+- Collecting hobbies faster than time
+
+## Spoken languages
+
+- Speaks Hebrew & Danish
+
+## Off the clock
+
+- ⚡ I have rewritten this README more than once.
+
+## Who am I
+
+- 📍 Based in Austria
+- 🎯 Interested in self-hosting and Python
+
+## Daily drivers
+
+- C & Linux, Python, Go & Rust, JavaScript, TypeScript, React & Node.js, C
